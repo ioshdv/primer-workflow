@@ -1,0 +1,11 @@
+name: Saludo al Mundo
+
+on:
+  push:
+    branches: [ master ]
+
+jobs:
+  saludo:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hola Mundo"
